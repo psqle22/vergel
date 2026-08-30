@@ -1,0 +1,1025 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verde Web | Paginas web para negocios locales de Colombia</title>
+  <meta name="description" content="Paginas web para negocios locales en Colombia: peluquerías, restaurantes, talleres y mas. Desde $119.000 con WhatsApp y hosting. Lista en 7 dias.">
+  <meta property="og:title" content="Verde Web | Webs para negocios locales">
+  <meta property="og:description" content="Desde $119.000 tu web con WhatsApp y hosting. Lista en 7 dias.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='%230E5A44'/><circle cx='50' cy='50' r='26' fill='%23F2B33D'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "VerdeWeb",
+    "description": "Páginas web y SEO local para negocios locales de Colombia.",
+    "areaServed": "Colombia",
+    "priceRange": "$119.000 - $299.000 COP",
+    "makesOffer": [
+      { "@type": "Offer", "name": "Plan Arranque", "price": "119000", "priceCurrency": "COP" },
+      { "@type": "Offer", "name": "Plan Crece", "price": "219000", "priceCurrency": "COP" },
+      { "@type": "Offer", "name": "Plan Todo Incluido", "price": "299000", "priceCurrency": "COP" }
+    ],
+    "sameAs": ["https://wa.me/573000000000"],
+    "contactPoint": { "@type": "ContactPoint", "email": "hola@verdeweb.co", "contactType": "sales", "availableLanguage": "es" }
+  }
+  </script>
+  <style>
+    :root {
+      --verde: #0C0B08;
+      --verde-osc: #000000;
+      --verde-claro: #FFF5C9;
+      --oro: #FFD400;
+      --oro-osc: #D9B400;
+      --coral: #FF5A00;
+      --tinta: #16130E;
+      --crema: #FFFBEF;
+      --linea: #E7DFC8;
+      --blanco: #FFFFFF;
+      --wasap: #25D366;
+      --wasap-osc: #128C7E;
+      --radio: 18px;
+      --sombra: 0 12px 34px rgba(12, 11, 8, 0.16);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Work Sans", system-ui, -apple-system, Arial, sans-serif;
+      color: var(--tinta);
+      line-height: 1.6;
+      background: var(--crema);
+      -webkit-font-smoothing: antialiased;
+    }
+    .contenedor { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+
+    h1, h2, h3, .display {
+      font-family: "Bricolage Grotesque", "Work Sans", sans-serif;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.08; }
+    h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); line-height: 1.15; }
+    h3 { font-size: 1.2rem; font-weight: 700; }
+    section { padding: 84px 0; }
+    .eyebrow {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--verde);
+    }
+
+    a { color: var(--verde); }
+    a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
+      outline: 3px solid var(--oro);
+      outline-offset: 2px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      font-family: "Work Sans", sans-serif;
+      font-weight: 600;
+      font-size: 1rem;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s, box-shadow 0.2s, background 0.2s;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-verde { background: var(--verde); color: var(--blanco); box-shadow: 0 8px 22px rgba(14, 90, 68, 0.28); }
+    .btn-verde:hover { background: var(--verde-osc); }
+    .btn-oro { background: var(--oro); color: var(--tinta); box-shadow: 0 8px 22px rgba(242, 179, 61, 0.35); }
+    .btn-oro:hover { background: #f6c05e; }
+    .btn-wasap { background: var(--wasap); color: #fff; box-shadow: 0 8px 22px rgba(37, 211, 102, 0.3); }
+    .btn-wasap:hover { background: #1fb959; }
+    .btn-borde { background: transparent; color: var(--verde); border: 2px solid var(--verde); }
+    .btn-borde:hover { background: var(--verde-claro); }
+    .btn-bloque { width: 100%; }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      background: rgba(255, 247, 230, 0.88);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--linea);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { display: flex; align-items: center; gap: 9px; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.35rem; text-decoration: none; color: var(--tinta); }
+    .logo-marca { width: 34px; height: 34px; border-radius: 12px; background: var(--verde); position: relative; }
+    .logo-marca::after { content: ""; position: absolute; inset: 9px; border-radius: 50%; background: var(--oro); }
+    .logo em { font-style: normal; color: var(--verde); }
+    .nav-links { list-style: none; display: flex; gap: 26px; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--tinta); font-weight: 500; font-size: 0.95rem; }
+    .nav-links a:hover { color: var(--verde); }
+    .nav-links .btn { color: var(--blanco); padding: 10px 20px; font-size: 0.92rem; }
+    .nav-toggle { display: none; background: none; border: none; font-size: 1.6rem; cursor: pointer; color: var(--tinta); }
+
+    .hero { position: relative; overflow: hidden; padding: 88px 0 96px; }
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 520px;
+      height: 520px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(242, 179, 61, 0.22), transparent 65%);
+      top: -140px;
+      right: -120px;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 460px;
+      height: 460px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(14, 90, 68, 0.14), transparent 65%);
+      bottom: -180px;
+      left: -140px;
+    }
+    .hero-grid { position: relative; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: center; }
+
+    .hero h1 .subrayado { position: relative; color: var(--verde); }
+    .hero h1 .subrayado::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 4px;
+      height: 12px;
+      background: var(--oro);
+      z-index: -1;
+      border-radius: 4px;
+      transform: rotate(-1deg);
+    }
+    .hero p.lead { margin: 22px 0 30px; font-size: 1.1rem; color: #4b5c53; max-width: 520px; }
+    .hero-acciones { display: flex; gap: 14px; flex-wrap: wrap; }
+    .chips-trust { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
+    .chip {
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--blanco);
+      border: 1px solid var(--linea);
+      color: var(--verde);
+    }
+    .chip b { color: var(--tinta); font-weight: 600; }
+
+    .chat {
+      background: var(--blanco);
+      border-radius: 26px;
+      box-shadow: var(--sombra);
+      overflow: hidden;
+      max-width: 400px;
+      margin-left: auto;
+      border: 1px solid var(--linea);
+    }
+    .chat-head { display: flex; align-items: center; gap: 12px; padding: 14px 18px; background: var(--wasap-osc); color: #fff; }
+    .chat-avatar { width: 38px; height: 38px; border-radius: 50%; background: #fff; color: var(--wasap-osc); font-weight: 700; display: grid; place-items: center; font-size: 0.8rem; }
+    .chat-head .estado-linea { font-size: 0.72rem; opacity: 0.85; display: flex; align-items: center; gap: 5px; }
+    .chat-head .estado-linea::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #7EE2A8; }
+    .chat-body { padding: 20px 18px; background: #ECE5DD; display: flex; flex-direction: column; gap: 10px; min-height: 210px; }
+    .burbuja { max-width: 82%; padding: 9px 12px; border-radius: 14px; font-size: 0.88rem; line-height: 1.4; box-shadow: 0 1px 1px rgba(0, 0, 0, 0.08); }
+    .burbuja.entrante { align-self: flex-start; background: #fff; border-top-left-radius: 4px; }
+    .burbuja.saliente { align-self: flex-end; background: #DCF8C6; border-top-right-radius: 4px; }
+    .ticks { text-align: right; font-size: 0.72rem; color: #859D7B; margin-top: 3px; }
+    .escribiendo { align-self: flex-start; background: #fff; border-radius: 14px; border-top-left-radius: 4px; padding: 12px 14px; display: flex; gap: 4px; }
+    .escribiendo i { width: 7px; height: 7px; border-radius: 50%; background: #a8a29e; animation: teclear 1.2s infinite; }
+    .escribiendo i:nth-child(2) { animation-delay: 0.15s; }
+    .escribiendo i:nth-child(3) { animation-delay: 0.3s; }
+    @keyframes teclear { 0%, 60%, 100% { transform: translateY(0); opacity: 0.5; } 30% { transform: translateY(-4px); opacity: 1; } }
+    .chat-pie { padding: 12px 18px; background: var(--blanco); font-size: 0.8rem; color: #6b7d72; }
+
+    .franja-problema { background: var(--verde-osc); color: #EAF3EE; }
+    .franja-problema .eyebrow { color: var(--oro); }
+    .franja-problema h2 { color: var(--blanco); margin-bottom: 18px; }
+    .franja-sub { max-width: 700px; margin: 0 auto 44px; text-align: center; color: #BBD0C6; }
+    .problema-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+    .tarjeta-problema { background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.13); border-radius: var(--radio); padding: 26px; }
+    .tarjeta-problema h3 { color: var(--oro); margin-bottom: 8px; font-size: 1.05rem; }
+    .tarjeta-problema p { font-size: 0.94rem; color: #D4E4DC; }
+
+    .servicios-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+    .tarjeta-servicio {
+      background: var(--blanco);
+      border: 1px solid var(--linea);
+      border-radius: var(--radio);
+      padding: 30px;
+      border-top: 5px solid var(--verde);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .tarjeta-servicio:nth-child(2) { border-top-color: var(--oro); }
+    .tarjeta-servicio:nth-child(3) { border-top-color: var(--coral); }
+    .tarjeta-servicio:hover { transform: translateY(-5px); box-shadow: var(--sombra); }
+    .tarjeta-servicio p { color: #5a6b62; font-size: 0.95rem; margin-top: 8px; }
+
+    .seccion-centrada h2 { text-align: center; }
+    .seccion-centrada .eyebrow { display: block; text-align: center; margin-bottom: 12px; }
+
+    .precios { background: var(--verde-claro); }
+    .precios-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; align-items: stretch; }
+    .tarjeta-precio {
+      background: var(--blanco);
+      border: 1px solid var(--linea);
+      border-radius: var(--radio);
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .tarjeta-precio .plan-nombre { font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 1.25rem; }
+    .tarjeta-precio .precio { margin: 14px 0 18px; }
+    .tarjeta-precio .precio .moneda { font-family: "IBM Plex Mono", monospace; font-size: 1rem; color: var(--verde); }
+    .tarjeta-precio .precio .cantidad { font-family: "IBM Plex Mono", monospace; font-size: 2.2rem; font-weight: 600; color: var(--tinta); }
+    .tarjeta-precio .precio .nota { display: block; font-size: 0.8rem; color: #6b7d72; font-family: "Work Sans", sans-serif; }
+    .tarjeta-precio .mensualidad {
+      display: inline-block;
+      margin-top: 8px;
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      background: var(--verde-claro);
+      color: var(--verde);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .tarjeta-precio.plan-fuerte .mensualidad { background: rgba(255, 255, 255, 0.18); color: var(--blanco); }
+    .tarjeta-precio ul { list-style: none; margin-bottom: 22px; flex: 1; }
+    .tarjeta-precio li { padding-left: 26px; position: relative; margin-bottom: 9px; font-size: 0.92rem; color: #3c4c44; }
+    .tarjeta-precio li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 5px;
+      width: 14px;
+      height: 14px;
+      border-radius: 5px;
+      background: var(--verde-claro);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E5A44' stroke-width='3.5'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E");
+      background-size: 10px;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    .tarjeta-precio.plan-fuerte {
+      background: var(--verde);
+      border-color: var(--verde);
+      color: #fff;
+      transform: translateY(-8px);
+      box-shadow: var(--sombra);
+    }
+    .tarjeta-precio.plan-fuerte .plan-nombre,
+    .tarjeta-precio.plan-fuerte .precio .cantidad { color: #fff; }
+    .tarjeta-precio.plan-fuerte .precio .nota { color: #BBD0C6; }
+    .tarjeta-precio.plan-fuerte li { color: #EAF3EE; }
+    .tarjeta-precio.plan-fuerte li::before { background-color: rgba(255, 255, 255, 0.18); background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23F2B33D' stroke-width='3.5'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E"); }
+    .etiqueta-fuerte {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--oro);
+      color: var(--tinta);
+      font-family: "IBM Plex Mono", monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      padding: 5px 16px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .precios-nota { text-align: center; margin-top: 34px; font-size: 0.85rem; color: #5a6b62; }
+
+    .pasos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 26px; }
+    .paso { text-align: center; padding: 10px; }
+    .numero {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 52px;
+      height: 52px;
+      border-radius: 16px;
+      background: var(--verde);
+      color: var(--blanco);
+      font-family: "IBM Plex Mono", monospace;
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+      position: relative;
+    }
+    .paso:nth-child(2) .numero { background: var(--oro); color: var(--tinta); }
+    .paso:nth-child(3) .numero { background: var(--coral); color: #fff; }
+    .paso h3 { margin-bottom: 8px; }
+    .paso p { color: #5a6b62; font-size: 0.94rem; max-width: 260px; margin: 0 auto; }
+
+    .contacto { background: var(--crema); }
+    .contacto-grid { display: grid; grid-template-columns: 1fr 1.05fr; gap: 48px; align-items: start; }
+    .contacto-info h2 { margin-bottom: 14px; }
+    .contacto-info > p { color: #5a6b62; margin-bottom: 24px; }
+    .contacto-bloques { display: flex; flex-direction: column; gap: 18px; }
+    .contacto-bloque { display: flex; gap: 14px; align-items: flex-start; }
+    .contacto-icono {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+      border-radius: 14px;
+      background: var(--verde-claro);
+      display: grid;
+      place-items: center;
+    }
+    .contacto-icono svg { width: 22px; height: 22px; fill: var(--verde); }
+    .contacto-bloque a { font-weight: 600; text-decoration: none; }
+    .contacto-bloque a:hover { text-decoration: underline; }
+    .contacto-bloque p { font-size: 0.85rem; color: #6b7d72; }
+
+    .formulario {
+      background: var(--blanco);
+      border: 1px solid var(--linea);
+      border-radius: 22px;
+      padding: 30px;
+      box-shadow: var(--sombra);
+    }
+    .campo { margin-bottom: 16px; }
+    .campo label { display: block; font-weight: 500; font-size: 0.88rem; margin-bottom: 6px; color: #3c4c44; }
+    .campo input, .campo textarea {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1.5px solid var(--linea);
+      border-radius: 12px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      background: var(--crema);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .campo input:focus, .campo textarea:focus { outline: none; border-color: var(--verde); background: #fff; }
+    .estado-form { margin-top: 14px; font-weight: 600; font-size: 0.9rem; min-height: 22px; }
+    .estado-form.ok { color: var(--verde); }
+    .estado-form.error { color: #c0392b; }
+
+    footer { background: var(--verde-osc); color: #BBD0C6; padding: 44px 0 56px; }
+    footer .contenedor { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+    footer a { color: var(--oro); text-decoration: none; }
+    footer .pie-marca { color: #fff; font-family: "Bricolage Grotesque", sans-serif; font-size: 1.2rem; font-weight: 800; }
+    .pie-chico { font-size: 0.8rem; opacity: 0.7; }
+
+    .flotante-wasap {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 90;
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      background: var(--wasap);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 10px 28px rgba(37, 211, 102, 0.45);
+      transition: transform 0.2s;
+    }
+    .flotante-wasap:hover { transform: scale(1.08); }
+    .flotante-wasap svg { width: 30px; height: 30px; fill: #fff; }
+
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid, .contacto-grid { grid-template-columns: 1fr; }
+      .servicios-grid, .precios-grid, .pasos, .problema-grid { grid-template-columns: 1fr; }
+      .chat { margin: 0 auto; }
+      .tarjeta-precio.plan-fuerte { transform: none; }
+      section { padding: 64px 0; }
+    }
+    @media (max-width: 700px) {
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background: var(--crema);
+        flex-direction: column;
+        gap: 0;
+        padding: 12px 22px 22px;
+        border-bottom: 1px solid var(--linea);
+        box-shadow: var(--sombra);
+      }
+      .nav-links.visible { display: flex; }
+      .nav-links li { width: 100%; }
+      .nav-links a { display: block; padding: 13px 0; }
+      .nav-toggle { display: block; }
+    }
+  </style>
+  <style>
+    /* ==== Rediseño: amarillo + negro ==== */
+    body { background: var(--crema); color: var(--tinta); }
+    a { color: var(--tinta); }
+
+    header { background: rgba(255, 251, 239, 0.9); border-bottom-color: var(--linea); }
+    .logo em { color: var(--coral); }
+    .nav-links a:hover { color: var(--coral); }
+    .nav-links .btn { color: var(--tinta); }
+
+    .btn-verde { background: var(--oro); color: var(--tinta); box-shadow: 0 8px 22px rgba(255, 212, 0, 0.4); }
+    .btn-verde:hover { background: var(--oro-osc); color: var(--tinta); }
+    .btn-oro { background: var(--tinta); color: var(--blanco); box-shadow: 0 8px 22px rgba(12, 11, 8, 0.35); }
+    .btn-oro:hover { background: #2D291F; }
+    .btn-borde { color: var(--tinta); border-color: var(--tinta); }
+    .btn-borde:hover { background: #FFF1B8; }
+
+    /* ---- Hero negro + luz de faro ---- */
+    .hero {
+      background:
+        radial-gradient(900px 480px at 90% -8%, rgba(255, 212, 0, 0.26), transparent 62%),
+        radial-gradient(760px 480px at -8% 112%, rgba(255, 255, 255, 0.09), transparent 60%),
+        var(--verde-osc);
+    }
+    .hero::before { background: radial-gradient(circle, rgba(255, 212, 0, 0.2), transparent 65%); }
+    .hero::after { content: none; }
+    .hero .eyebrow { color: var(--oro); }
+    .hero h1 { color: #fff; }
+    .hero h1 .subrayado { color: #fff; }
+    .hero .lead { color: #EAE2C7; }
+    .hero .btn-borde { color: #fff; border-color: rgba(255, 255, 255, 0.55); }
+    .hero .btn-borde:hover { background: rgba(255, 255, 255, 0.12); }
+    .hero-grid { position: relative; z-index: 1; }
+
+    .chip { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 212, 0, 0.45); color: var(--oro); }
+    .chip b { color: #fff; }
+
+    .chat { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); border-color: rgba(0, 0, 0, 0.2); animation: flotar-chat 6s ease-in-out infinite; }
+    .chat-pie { color: #5A5340; }
+    @keyframes flotar-chat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+
+    .hero .faro {
+      position: absolute;
+      top: -24%;
+      left: -25%;
+      width: 55%;
+      height: 150%;
+      background: linear-gradient(115deg, transparent 30%, rgba(255, 212, 0, 0.3) 48%, rgba(255, 255, 255, 0.16) 52%, transparent 70%);
+      transform: rotate(10deg) translateX(-120%);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 0;
+      animation: faro 1.5s 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+    }
+    @keyframes faro { 0% { opacity: 0; transform: rotate(10deg) translateX(-120%); } 35% { opacity: 1; } 100% { opacity: 0; transform: rotate(10deg) translateX(130%); } }
+
+    .hero .forma { position: absolute; z-index: 0; pointer-events: none; }
+    .forma.flotante-1 { width: 64px; height: 64px; border-radius: 50%; background: var(--oro); top: 16%; left: 5%; animation: flotar 7s ease-in-out infinite; }
+    .forma.flotante-2 { width: 100px; height: 100px; border: 5px solid var(--oro); border-radius: 20px; top: 60%; left: 42%; animation: flotar 9s ease-in-out 1s infinite; }
+    .forma.postit {
+      width: 160px; height: 160px; background: var(--oro); border-radius: 6px;
+      box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.28); top: 6%; right: -16px;
+      display: grid; place-items: center; animation: flotar-postit 8s ease-in-out 0.5s infinite;
+    }
+    .postit-texto {
+      font-family: "Bricolage Grotesque", sans-serif;
+      font-weight: 800; font-size: 1.05rem; color: var(--tinta);
+      text-align: center; line-height: 1.25; transform: rotate(-7deg);
+    }
+    .postit-texto small {
+      display: block; font-family: "IBM Plex Mono", monospace; font-weight: 600;
+      font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 6px;
+    }
+    @keyframes flotar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+    @keyframes flotar-postit { 0%, 100% { transform: rotate(6deg) translateY(0); } 50% { transform: rotate(6deg) translateY(-14px); } }
+
+    .entrada { opacity: 0; animation: subir 0.7s cubic-bezier(0.2, 0.7, 0.3, 1) forwards; }
+    .entrada-1 { animation-delay: 0.05s; }
+    .entrada-2 { animation-delay: 0.18s; }
+    .entrada-3 { animation-delay: 0.3s; }
+    .entrada-4 { animation-delay: 0.42s; }
+    .entrada-5 { animation-delay: 0.54s; }
+    @keyframes subir { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+
+    .burbuja, .escribiendo { animation: burbuja 0.5s cubic-bezier(0.2, 0.8, 0.3, 1.2) forwards; opacity: 0; transform: translateY(8px) scale(0.95); }
+    .burbuja:nth-of-type(1) { animation-delay: 0.7s; }
+    .burbuja:nth-of-type(2) { animation-delay: 1.1s; }
+    .escribiendo { animation-delay: 1.5s; }
+    @keyframes burbuja { to { opacity: 1; transform: none; } }
+
+    /* ---- Marquee de rubros ---- */
+    .marquee { background: var(--oro); color: var(--tinta); overflow: hidden; padding: 13px 0; border-top: 2px solid var(--tinta); border-bottom: 2px solid var(--tinta); }
+    .marquee-track { display: flex; width: max-content; white-space: nowrap; animation: marquee 24s linear infinite; }
+    .marquee-grupo { display: flex; align-items: center; gap: 36px; padding-right: 36px; font-family: "IBM Plex Mono", monospace; font-weight: 600; font-size: 0.95rem; letter-spacing: 0.12em; text-transform: uppercase; }
+    .marquee-grupo .sep { opacity: 0.55; }
+    @keyframes marquee { to { transform: translateX(-50%); } }
+
+    /* ---- Franja problema (fondo amarillo lavado) ---- */
+    .franja-problema { background: var(--verde-claro); color: var(--tinta); }
+    .franja-problema .eyebrow { color: var(--coral); }
+    .franja-problema h2 { color: var(--tinta); }
+    .franja-sub { color: #6B624A; }
+    .tarjeta-problema { background: var(--blanco); border: 2px solid var(--tinta); box-shadow: 6px 6px 0 rgba(22, 19, 14, 1); border-radius: 16px; }
+    .tarjeta-problema h3 { color: var(--coral); }
+    .tarjeta-problema p { color: #4A4640; }
+
+    /* ---- Tarjetas de servicio (poster con borde duro) ---- */
+    .tarjeta-servicio { background: var(--blanco); border: 2px solid var(--tinta); border-top: 6px solid var(--oro); box-shadow: 7px 7px 0 rgba(22, 19, 14, 1); }
+    .tarjeta-servicio:nth-child(2) { border-top-color: var(--coral); }
+    .tarjeta-servicio:hover { transform: translate(-3px, -3px); box-shadow: 11px 11px 0 rgba(22, 19, 14, 1); }
+    .icono-servicio { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 13px; background: var(--tinta); margin-bottom: 16px; }
+    .icono-servicio svg { width: 24px; height: 24px; stroke: var(--oro); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+    /* ---- Pasos ---- */
+    .paso .numero { background: var(--tinta); color: var(--oro); }
+    .paso:nth-child(2) .numero { background: var(--oro); color: var(--tinta); }
+    .paso:nth-child(3) .numero { background: var(--coral); color: #fff; }
+    .paso p { color: #5A5446; }
+
+    /* ---- Precios (sección invertida) ---- */
+    .precios { background: #0D0B07; color: #fff; }
+    .precios .eyebrow { color: var(--oro); }
+    .precios h2 { color: #fff; }
+    .precios .precios-nota { color: #C9BE9E; }
+    .tarjeta-precio { background: var(--blanco); border: 2px solid var(--tinta); box-shadow: 7px 7px 0 var(--oro); color: var(--tinta); }
+    .tarjeta-precio .precio .moneda { color: var(--coral); }
+    .tarjeta-precio .precio .cantidad { color: var(--tinta); }
+    .tarjeta-precio .mensualidad { background: #FFF1B0; color: #7A5C00; }
+    .tarjeta-precio li { color: #403B2E; }
+    .tarjeta-precio li::before {
+      background: rgba(22, 19, 14, 0.06);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230C0B08' stroke-width='3.5'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E");
+    }
+    .tarjeta-precio.plan-fuerte { background: var(--oro); border: 2px solid var(--oro); box-shadow: 8px 8px 0 var(--blanco); color: var(--tinta); }
+    .etiqueta-fuerte { background: var(--tinta); color: var(--oro); }
+    .tarjeta-precio.plan-fuerte .plan-nombre, .tarjeta-precio.plan-fuerte .precio .cantidad { color: var(--tinta); }
+    .tarjeta-precio.plan-fuerte .precio .nota { color: #4E4200; }
+    .tarjeta-precio.plan-fuerte .mensualidad { background: var(--tinta); color: var(--oro); }
+    .tarjeta-precio.plan-fuerte li { color: #241F10; }
+    .tarjeta-precio.plan-fuerte li::before {
+      background-color: rgba(12, 11, 8, 0.12);
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230C0B08' stroke-width='3.5'%3E%3Cpath d='M5 13l4 4L19 7'/%3E%3C/svg%3E");
+    }
+
+    /* ---- Contacto (banda negra de cierre) ---- */
+    .contacto { background: #0D0B07; }
+    .contacto .eyebrow { color: var(--oro); }
+    .contacto h2 { color: #fff; }
+    .contacto-info > p, .contacto-bloque p { color: #CFC5A5; }
+    .contacto-bloque a { color: #fff; }
+    .contacto-icono { background: rgba(255, 212, 0, 0.15); }
+    .contacto-icono svg { fill: var(--oro); }
+    .formulario { background: var(--blanco); border: 2px solid var(--tinta); box-shadow: 8px 8px 0 var(--oro); }
+    .campo input, .campo textarea { background: #FFF7DE; border-color: var(--linea); }
+    .campo input:focus, .campo textarea:focus { border-color: var(--tinta); background: #fff; }
+    .estado-form.ok { color: #1E8E3E; }
+
+    footer { background: #000; }
+    footer a { color: var(--oro); }
+    footer .pie-marca { color: #fff; }
+
+    /* ---- Tilt 3D ---- */
+    .tarjeta-servicio, .tarjeta-precio, .tarjeta-problema { transform-style: preserve-3d; }
+
+    /* ---- Barra de progreso de scroll ---- */
+    .barra-progreso { position: fixed; top: 0; left: 0; height: 4px; width: 0; background: linear-gradient(90deg, var(--oro), var(--coral)); z-index: 120; transition: width 0.1s linear; }
+
+    @media (max-width: 880px) {
+      .forma.flotante-2 { display: none; }
+    }
+    @media (max-width: 700px) {
+      .forma.postit, .forma.flotante-2 { display: none; }
+      .forma.flotante-1 { top: auto; bottom: 6%; left: 4%; width: 42px; height: 42px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .entrada, .burbuja, .escribiendo { opacity: 1; animation: none; transform: none; }
+      .marquee-track, .chat, .hero .faro, .hero .forma { animation: none; }
+      .hero .faro { opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="barra-progreso" id="barra-progreso" aria-hidden="true"></div>
+  <header>
+    <nav class="nav contenedor">
+      <a href="#inicio" class="logo"><span class="logo-marca"></span>Verde<em>Web</em></a>
+      <ul class="nav-links">
+        <li><a href="#porque">Por qué</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#seo">SEO</a></li>
+        <li><a href="#precios">Precios</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#contacto" class="btn btn-verde">Cotizar ya</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="faro" aria-hidden="true"></div>
+      <div class="forma flotante-1" aria-hidden="true"></div>
+      <div class="forma flotante-2" aria-hidden="true"></div>
+      <div class="forma postit" aria-hidden="true">
+        <p class="postit-texto">SU WEB AQUÍ<small>lista en 7 días</small></p>
+      </div>
+      <div class="contenedor hero-grid">
+        <div>
+          <p class="eyebrow entrada entrada-1">Agencia de webs para negocios locales</p>
+          <h1 class="entrada entrada-2">Si tu negocio no tiene web, <span class="subrayado">el cliente se va con el de al lado.</span></h1>
+          <p class="lead entrada entrada-3">Hacemos tu página en <strong>7 días</strong>, desde <strong>$119.000</strong>, con botón de WhatsApp y todo lo que necesitás para que te encuentren, te escriban y te reserven.</p>
+          <div class="hero-acciones entrada entrada-4">
+            <a href="#contacto" class="btn btn-verde">Quiero mi web</a>
+            <a href="#precios" class="btn btn-borde">Ver precios</a>
+          </div>
+          <div class="chips-trust entrada entrada-5">
+            <span class="chip">Lista en <b>7 días</b></span>
+            <span class="chip">Desde <b>$119.000</b></span>
+            <span class="chip">Bot de <b>WhatsApp</b></span>
+          </div>
+        </div>
+
+        <div class="chat" aria-hidden="true">
+          <div class="chat-head">
+            <span class="chat-avatar">VN</span>
+            <div>
+              <strong style="font-size:0.92rem">Verde Web</strong>
+              <span class="estado-linea">en línea</span>
+            </div>
+          </div>
+          <div class="chat-body">
+            <div class="burbuja entrante">
+              Buenas, mi negocio ni aparece en Google y estoy perdiendo clientes.
+              <div class="ticks">12:02</div>
+            </div>
+            <div class="burbuja saliente">
+              Hola! Con nosotros tiene web y WhatsApp para reservas esta misma semana. ¿Le mando un ejemplo gratis?
+              <div class="ticks">✓✓ 12:03</div>
+            </div>
+            <div class="escribiendo"><i></i><i></i><i></i></div>
+          </div>
+          <div class="chat-pie">Así es un mensaje de tu web con bot de WhatsApp.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-grupo">
+          <span>Peluquerías</span><span class="sep">★</span><span>Restaurantes</span><span class="sep">★</span><span>Talleres</span><span class="sep">★</span><span>Estéticas</span><span class="sep">★</span><span>Cafés</span><span class="sep">★</span><span>Mecánicos</span><span class="sep">★</span><span>Clínicas</span><span class="sep">★</span><span>Gimnasios</span><span class="sep">★</span><span>7 días</span><span class="sep">★</span><span>Desde $119.000</span>
+        </div>
+        <div class="marquee-grupo">
+          <span>Peluquerías</span><span class="sep">★</span><span>Restaurantes</span><span class="sep">★</span><span>Talleres</span><span class="sep">★</span><span>Estéticas</span><span class="sep">★</span><span>Cafés</span><span class="sep">★</span><span>Mecánicos</span><span class="sep">★</span><span>Clínicas</span><span class="sep">★</span><span>Gimnasios</span><span class="sep">★</span><span>7 días</span><span class="sep">★</span><span>Desde $119.000</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="porque" class="franja-problema">
+      <div class="contenedor">
+        <p class="eyebrow" style="text-align:center; display:block; margin-bottom:12px">¿Le pasa esto a su negocio?</p>
+        <h2 style="text-align:center">Sin web, sucede esto:</h2>
+        <p class="franja-sub">No es su culpa: en Colombia la mayoría de negocios locales ni siquiera sale en Google Maps con su web. Y cuando el cliente busca, elige al que sí aparece.</p>
+        <div class="problema-grid">
+          <div class="tarjeta-problema reveal">
+            <h3>No lo encuentran por nombre</h3>
+            <p>Buscan su negocio y no sale nada. El cliente duda y sigue buscando a otro que sí tenga página.</p>
+          </div>
+          <div class="tarjeta-problema reveal">
+            <h3>Pierde reservas y llamadas</h3>
+            <p>La gente quiere ver precios, horarios y reservar desde el celular. Sin web, no llama ni se acerca.</p>
+          </div>
+          <div class="tarjeta-problema reveal">
+            <h3>Pagó por una web que nadie hizo</h3>
+            <p>Webs caras que tardan meses o quedan a medias. Acá es simple: web + WhatsApp + Google, lista en 7 días.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="seccion-centrada">
+      <div class="contenedor">
+        <p class="eyebrow">Lo que hacemos</p>
+        <h2>Su web, de verdad simple</h2>
+        <div class="servicios-grid" style="margin-top:44px">
+          <article class="tarjeta-servicio reveal">
+            <span class="icono-servicio" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg></span>
+            <h3>Web Lista</h3>
+            <p>Una página con su información, fotos, horarios, mapa y botón de WhatsApp. Perfecta para arrancar hoy.</p>
+          </article>
+          <article class="tarjeta-servicio reveal">
+            <span class="icono-servicio" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <h3>Web que aparece en Google</h3>
+            <p>Su web sale en Google Maps y en las búsquedas de su ciudad. Más clientes caminando por la puerta.</p>
+          </article>
+          <article class="tarjeta-servicio reveal">
+            <span class="icono-servicio" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-8.5 8.5 8.5 8.5 0 0 1-3.86-.86L3 21l1.86-5.7A8.5 8.5 0 1 1 21 11.5Z"/></svg></span>
+            <h3>Web con bot de WhatsApp</h3>
+            <p>Agenda de turnos con confirmación y recordatorios automáticos por WhatsApp. Ideal peluquerías, estéticas y talleres.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="seo" class="seccion-centrada" style="border-top:1px solid var(--linea)">
+      <div class="contenedor">
+        <p class="eyebrow">SEO local</p>
+        <h2>Que lo busquen por su rubro, no solo por su nombre</h2>
+        <p style="max-width:640px; margin:0 auto 44px; text-align:center; color:#5a6b62">Sin humo ni promesas de "primer puesto": su negocio queda bien presentado, rápido y medible en Google y en la ficha de Maps.</p>
+        <div class="servicios-grid">
+          <article class="tarjeta-servicio reveal">
+            <h3>Ficha de Google Maps</h3>
+            <p>Su negocio con web aparece con reseñas, horarios y botón para llamar o escribir por WhatsApp.</p>
+          </article>
+          <article class="tarjeta-servicio reveal">
+            <h3>Textos pensados para su ciudad</h3>
+            <p>Títulos y descripciones con su rubro y su barrio, para que Google entienda qué vende y dónde está.</p>
+          </article>
+          <article class="tarjeta-servicio reveal">
+            <h3>Mida lo que pasa</h3>
+            <p>Instalamos Google Analytics y en el plan completo el seguimiento de los turnos llegados por WhatsApp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="precios" class="precios seccion-centrada">
+      <div class="contenedor">
+        <p class="eyebrow">Precios</p>
+        <h2>Por un plato de bandeja paisa</h2>
+        <div class="precios-grid" style="margin-top:44px">
+          <article class="tarjeta-precio reveal">
+            <h3 class="plan-nombre">Arranque</h3>
+            <div class="precio">
+              <span class="moneda">$</span><span class="cantidad">119.000</span>
+              <span class="nota">diseño, pago único</span>
+              <span class="mensualidad">+ $35.000/mes hosting y dominio</span>
+            </div>
+            <ul>
+              <li>Web de 1 página con fotos e info</li>
+              <li>Botón de WhatsApp</li>
+              <li>Mapa y horarios</li>
+              <li>Lista en 7 días</li>
+              <li>Hosting y dominio opcionales</li>
+            </ul>
+            <a href="#contacto" class="btn btn-borde btn-bloque">Elegir Arranque</a>
+          </article>
+
+          <article class="tarjeta-precio plan-fuerte reveal">
+            <p class="etiqueta-fuerte">Más elegido</p>
+            <h3 class="plan-nombre">Crece</h3>
+            <div class="precio">
+              <span class="moneda">$</span><span class="cantidad">219.000</span>
+              <span class="nota">diseño, pago único</span>
+              <span class="mensualidad">+ $45.000/mes hosting y dominio</span>
+            </div>
+            <ul>
+              <li>Web de 3 a 5 páginas</li>
+              <li>Ficha de Google Maps con su web</li>
+              <li>SEO básico: títulos y textos para su rubro y ciudad</li>
+              <li>Formulario de contacto</li>
+              <li>Fotos y textos incluidos</li>
+              <li>Rediseño gratis el primer año</li>
+              <li>Copias de seguridad incluidas</li>
+            </ul>
+            <a href="#contacto" class="btn btn-oro btn-bloque">Elegir Crece</a>
+          </article>
+
+          <article class="tarjeta-precio reveal">
+            <h3 class="plan-nombre">Todo Incluido</h3>
+            <div class="precio">
+              <span class="moneda">$</span><span class="cantidad">299.000</span>
+              <span class="nota">diseño, pago único</span>
+              <span class="mensualidad">+ $55.000/mes hosting, dominio y bot</span>
+            </div>
+            <ul>
+              <li>Todo lo del plan Crece</li>
+              <li>Bot de WhatsApp real: agenda, confirmación y recordatorios de turnos</li>
+              <li>Google Analytics + seguimiento de turnos</li>
+              <li>Sincroniza con el horario real del negocio</li>
+              <li>Hosting, dominio y bot de WhatsApp</li>
+            </ul>
+            <a href="#contacto" class="btn btn-verde btn-bloque">Elegir Todo Incluido</a>
+          </article>
+        </div>
+        <p class="precios-nota">Precios en pesos colombianos. El diseño es pago único; la mensualidad cubre el hosting, el dominio y el bot de WhatsApp (los costos reales del servicio), sin letra chica.</p>
+      </div>
+    </section>
+
+    <section id="como-funciona" class="seccion-centrada">
+      <div class="contenedor">
+        <p class="eyebrow">El proceso, sin vueltas</p>
+        <h2>De cero a online en 7 días</h2>
+        <div class="pasos" style="margin-top:44px">
+          <div class="paso reveal">
+            <span class="numero">1</span>
+            <h3>Cuéntenos su negocio</h3>
+            <p>Nos escribe por el formulario o WhatsApp: qué hace, dónde está y qué necesita.</p>
+          </div>
+          <div class="paso reveal">
+            <span class="numero">2</span>
+            <h3>Diseñamos su web</h3>
+            <p>En 3 días le mostramos la maqueta y la ajustamos hasta que le guste.</p>
+          </div>
+          <div class="paso reveal">
+            <span class="numero">3</span>
+            <h3>La publicamos</h3>
+            <p>En el día 7 está online, con su nombre, su WhatsApp y en Google.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div class="contenedor contacto-grid">
+        <div class="contacto-info reveal">
+          <p class="eyebrow">Contacto</p>
+          <h2>¿Listo para dejar de perder clientes?</h2>
+          <p>Escríbanos y en menos de 24 horas le respondemos con una propuesta sin compromiso.</p>
+          <div class="contacto-bloques">
+            <div class="contacto-bloque">
+              <span class="contacto-icono">
+                <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m2 8 10 6 10-6"/></svg>
+              </span>
+              <div>
+                <a href="mailto:hola@verdeweb.co">hola@verdeweb.co</a>
+                <p>Respuesta en menos de 24 h</p>
+              </div>
+            </div>
+            <div class="contacto-bloque">
+              <span class="contacto-icono">
+                <svg viewBox="0 0 24 24"><path d="M12 1.5A10.5 10.5 0 0 0 1.9 15L1 22l7.2-1.9A10.5 10.5 0 1 0 12 1.5Zm5.4 14.9c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.2-3.5-.8-2.9-1.1-4.8-4.1-4.9-4.3-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.4l.9 2.2c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.5 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.2.6.4.1.2.1.7-.6 1.6Z"/></svg>
+              </span>
+              <div>
+                <a href="#" id="enlace-wa-contacto">WhatsApp directo</a>
+                <p>Le respondemos por chat</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <form id="form-contacto" class="formulario reveal" novalidate>
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <input type="hidden" name="_subject" value="Nuevo lead desde la web">
+          <div class="campo">
+            <label for="nombre">Su nombre</label>
+            <input type="text" id="nombre" name="Nombre" required>
+          </div>
+          <div class="campo">
+            <label for="negocio">Nombre de su negocio</label>
+            <input type="text" id="negocio" name="Negocio" required>
+          </div>
+          <div class="campo">
+            <label for="ciudad">Ciudad</label>
+            <input type="text" id="ciudad" name="Ciudad" required>
+          </div>
+          <div class="campo">
+            <label for="email">Su email</label>
+            <input type="email" id="email" name="Email" required>
+          </div>
+          <div class="campo">
+            <label for="telefono">WhatsApp / teléfono</label>
+            <input type="tel" id="telefono" name="Telefono">
+          </div>
+          <div class="campo">
+            <label for="mensaje">¿Qué necesita?</label>
+            <textarea id="mensaje" name="Mensaje" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-verde btn-bloque">Enviar y recibir propuesta</button>
+          <p id="estado-form" class="estado-form" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <p class="pie-marca">Verde<span style="color:var(--oro)">Web</span></p>
+      <p>Páginas web para negocios locales de Colombia.</p>
+      <p><a href="mailto:hola@verdeweb.co">hola@verdeweb.co</a> · <a href="#" id="enlace-wa-footer">WhatsApp</a></p>
+      <p class="pie-chico">© <span id="anio"></span> VerdeWeb</p>
+    </div>
+  </footer>
+
+  <a href="#" id="flotante-wa" class="flotante-wasap" aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M12 1.5A10.5 10.5 0 0 0 1.9 15L1 22l7.2-1.9A10.5 10.5 0 1 0 12 1.5Zm5.4 14.9c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.2-3.5-.8-2.9-1.1-4.8-4.1-4.9-4.3-.1-.2-1.2-1.5-1.2-2.9s.7-2.1 1-2.4c.2-.3.5-.4.7-.4h.5c.2 0 .4 0 .6.4l.9 2.2c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.5 2.5 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.2.6.4.1.2.1.7-.6 1.6Z"/></svg>
+  </a>
+
+  <script>
+    const CONFIG = {
+      agencia: "VerdeWeb",
+      email: "hola@verdeweb.co",
+      whatsapp: "573000000000",
+      formularioEndpoint: "https://formsubmit.co/ajax/hola@verdeweb.co",
+    };
+
+    document.getElementById("anio").textContent = new Date().getFullYear();
+
+    const toggle = document.querySelector(".nav-toggle");
+    const links = document.querySelector(".nav-links");
+    toggle.addEventListener("click", () => links.classList.toggle("visible"));
+    links.addEventListener("click", (e) => {
+      if (e.target.tagName === "A") links.classList.remove("visible");
+    });
+
+    function normalizar(numero) {
+      return String(numero || "").replace(/[^\d]/g, "");
+    }
+    function enlaceWhatsApp(texto) {
+      return "https://wa.me/" + normalizar(CONFIG.whatsapp) + "?text=" + encodeURIComponent(texto);
+    }
+    document.getElementById("enlace-wa-contacto").setAttribute("href", enlaceWhatsApp("Hola, quiero una web para mi negocio"));
+    document.getElementById("enlace-wa-footer").setAttribute("href", enlaceWhatsApp("Hola, quiero una web para mi negocio"));
+    document.getElementById("flotante-wa").setAttribute("href", enlaceWhatsApp("Hola, quiero una web para mi negocio"));
+
+    const formulario = document.getElementById("form-contacto");
+    const estado = document.getElementById("estado-form");
+    function mostrarEstado(tipo, texto) {
+      estado.className = "estado-form " + tipo;
+      estado.textContent = texto;
+    }
+    formulario.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      estado.className = "estado-form";
+      estado.textContent = "Enviando...";
+      const datos = new FormData(formulario);
+      if (datos.get("_honey")) return;
+      datos.delete("_honey");
+      datos.set("_subject", "Nuevo lead desde la web");
+      try {
+        const res = await fetch(CONFIG.formularioEndpoint, {
+          method: "POST",
+          body: datos,
+          headers: { Accept: "application/json" },
+        });
+        const resultado = await res.json();
+        if (resultado.success) {
+          mostrarEstado("ok", "Recibido. Le contestamos en menos de 24 horas.");
+          formulario.reset();
+        } else {
+          mostrarEstado("error", "No se pudo enviar. Escríbanos a " + CONFIG.email + " o por WhatsApp.");
+          abrirWhatsAppFallback(datos);
+        }
+      } catch (err) {
+        mostrarEstado("error", "No se pudo enviar. Le abrimos WhatsApp para hablar directo.");
+        abrirWhatsAppFallback(datos);
+      }
+    });
+    function abrirWhatsAppFallback(datos) {
+      const texto = [
+        "Hola, quiero una web. Mis datos:",
+        "Nombre: " + (datos.get("Nombre") || "-"),
+        "Negocio: " + (datos.get("Negocio") || "-"),
+        "Ciudad: " + (datos.get("Ciudad") || "-"),
+        "Email: " + (datos.get("Email") || "-"),
+        "Mensaje: " + (datos.get("Mensaje") || "-"),
+      ].join("\n");
+      window.open(enlaceWhatsApp(texto), "_blank");
+    }
+
+    const observador = new IntersectionObserver(
+      (entradas) => {
+        entradas.forEach((ent) => {
+          if (ent.isIntersecting) {
+            ent.target.classList.add("visible");
+            observador.unobserve(ent.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => observador.observe(el));
+
+    const barraProgreso = document.getElementById("barra-progreso");
+    function actualizarProgreso() {
+      const doc = document.documentElement;
+      const max = doc.scrollHeight - doc.clientHeight;
+      barraProgreso.style.width = (max > 0 ? (doc.scrollTop / max) * 100 : 0) + "%";
+    }
+    window.addEventListener("scroll", actualizarProgreso, { passive: true });
+    actualizarProgreso();
+
+    const reduzca = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const punteroFino = window.matchMedia("(pointer: fine)").matches;
+    if (!reduzca && punteroFino) {
+      document.querySelectorAll(".tarjeta-servicio, .tarjeta-problema, .tarjeta-precio:not(.plan-fuerte)").forEach((tarjeta) => {
+        tarjeta.addEventListener("pointermove", (e) => {
+          const r = tarjeta.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width - 0.5;
+          const y = (e.clientY - r.top) / r.height - 0.5;
+          tarjeta.style.transform = "translateY(-6px) rotateX(" + (y * -4).toFixed(2) + "deg) rotateY(" + (x * 4).toFixed(2) + "deg)";
+        });
+        tarjeta.addEventListener("pointerleave", () => { tarjeta.style.transform = ""; });
+      });
+    }
+  </script>
+</body>
+</html>

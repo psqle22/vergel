@@ -1,0 +1,17 @@
+{
+  "ciudad": "Madrid",
+  "categorias": ["peluqueria", "barberia", "estetica"],
+  "agencia": {
+    "nombre": "WebRápida Agencia",
+    "contacto": "Laura",
+    "propuesta": "web profesional con diseño desde $119.000 COP y mensualidad desde $35.000 que cubre hosting, dominio y bot de WhatsApp, lista en 7 días",
+    "cta_url": "https://calendly.com/tuagencia/llamada"
+  },
+  "gmail": {
+    "usuario": "tuagencia@gmail.com"
+  },
+  "envios": {
+    "diario": 300,
+    "pausa_seg": 30
+  }
+}

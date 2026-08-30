@@ -1,0 +1,7 @@
+node_modules/
+.env
+data/
+exports/
+servidor.pid.txt
+.playwright-mcp/
+desktop-top.png

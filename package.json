@@ -1,0 +1,22 @@
+{
+  "name": "agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "scrape": "node index.js scrape",
+    "messages": "node index.js messages",
+    "send": "node index.js send",
+    "export": "node index.js export",
+    "status": "node index.js status"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "nodemailer": "^9.0.6",
+    "playwright-core": "^1.62.1"
+  }
+}
