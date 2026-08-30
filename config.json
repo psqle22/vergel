@@ -1,14 +1,14 @@
 {
-  "ciudad": "Madrid",
-  "categorias": ["peluqueria", "barberia", "estetica"],
+  "ciudad": "Pereira",
+  "categorias": ["restaurante", "cafeteria", "bar", "comida_rapida"],
   "agencia": {
-    "nombre": "WebRápida Agencia",
-    "contacto": "Laura",
-    "propuesta": "web profesional con diseño desde $119.000 COP y mensualidad desde $35.000 que cubre hosting, dominio y bot de WhatsApp, lista en 7 días",
-    "cta_url": "https://calendly.com/tuagencia/llamada"
+    "nombre": "Vergel",
+    "contacto": "Equipo Vergel",
+    "propuesta": "web profesional desde $119.000 COP y mensualidad desde $35.000 que cubre hosting, dominio y bot de WhatsApp, lista en 7 días",
+    "cta_url": "https://wa.me/573000000000"
   },
   "gmail": {
-    "usuario": "tuagencia@gmail.com"
+    "usuario": "hola@vergel.co"
   },
   "envios": {
     "diario": 300,

@@ -4,4 +4,6 @@ data/
 exports/
 servidor.pid.txt
 .playwright-mcp/
-desktop-top.png
+*.png
+.agents/
+skills-lock.json
