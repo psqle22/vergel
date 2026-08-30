@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/
+exports/
+servidor.pid.txt
+.playwright-mcp/
+*.png
+.agents/
+skills-lock.json
