@@ -443,19 +443,19 @@
     .btn-borde { color: var(--tinta); border-color: var(--tinta); }
     .btn-borde:hover { background: #FFF1B8; }
 
-    /* ---- Hero negro + luz de faro ---- */
-    .hero {
-      background:
-        radial-gradient(900px 480px at 90% -8%, rgba(255, 212, 0, 0.26), transparent 62%),
-        radial-gradient(760px 480px at -8% 112%, rgba(255, 255, 255, 0.09), transparent 60%),
-        var(--verde-osc);
-    }
-    .hero::before { background: radial-gradient(circle, rgba(255, 212, 0, 0.2), transparent 65%); }
-    .hero::after { content: none; }
+    /* ---- Hero negro + fondo animado limpio ---- */
+    .hero::before, .hero::after { content: none; }
+    .fondo-hero { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+    .mancha { position: absolute; border-radius: 50%; filter: blur(70px); opacity: 0.55; will-change: transform; }
+    .mancha-1 { width: 540px; height: 540px; background: #FFE066; top: -190px; right: -130px; animation: mancha1 14s ease-in-out infinite; }
+    .mancha-2 { width: 470px; height: 470px; background: rgba(255, 255, 255, 0.16); bottom: -210px; left: -130px; animation: mancha2 18s ease-in-out infinite; }
+    @keyframes mancha1 { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(-45px, 35px) scale(1.06); } }
+    @keyframes mancha2 { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(55px, -35px) scale(1.1); } }
     .hero .eyebrow { color: var(--oro); }
     .hero h1 { color: #fff; }
     .hero h1 .subrayado { color: #fff; }
-    .hero .lead { color: #EAE2C7; }
+    .hero p.lead { color: #FFF6E0; max-width: 540px; font-size: 1.12rem; }
+    .hero .lead strong { color: var(--oro); font-weight: 600; }
     .hero .btn-borde { color: #fff; border-color: rgba(255, 255, 255, 0.55); }
     .hero .btn-borde:hover { background: rgba(255, 255, 255, 0.12); }
     .hero-grid { position: relative; z-index: 1; }
@@ -463,44 +463,31 @@
     .chip { background: rgba(255, 255, 255, 0.06); border-color: rgba(255, 212, 0, 0.45); color: var(--oro); }
     .chip b { color: #fff; }
 
-    .chat { box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55); border-color: rgba(0, 0, 0, 0.2); animation: flotar-chat 6s ease-in-out infinite; }
+    .telefono {
+      position: relative;
+      max-width: 420px;
+      margin-left: auto;
+      background: #0A0A0A;
+      border: 10px solid #0A0A0A;
+      border-radius: 40px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6), inset 0 0 0 2px rgba(255, 255, 255, 0.07);
+      animation: flotar-chat 6s ease-in-out infinite;
+    }
+    .telefono .chat { box-shadow: none; border: none; animation: none; }
+    .telefono::before {
+      content: "";
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90px;
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.22);
+      z-index: 2;
+    }
     .chat-pie { color: #5A5340; }
     @keyframes flotar-chat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-
-    .hero .faro {
-      position: absolute;
-      top: -24%;
-      left: -25%;
-      width: 55%;
-      height: 150%;
-      background: linear-gradient(115deg, transparent 30%, rgba(255, 212, 0, 0.3) 48%, rgba(255, 255, 255, 0.16) 52%, transparent 70%);
-      transform: rotate(10deg) translateX(-120%);
-      opacity: 0;
-      pointer-events: none;
-      z-index: 0;
-      animation: faro 1.5s 0.5s cubic-bezier(0.4, 0, 0.2, 1) forwards;
-    }
-    @keyframes faro { 0% { opacity: 0; transform: rotate(10deg) translateX(-120%); } 35% { opacity: 1; } 100% { opacity: 0; transform: rotate(10deg) translateX(130%); } }
-
-    .hero .forma { position: absolute; z-index: 0; pointer-events: none; }
-    .forma.flotante-1 { width: 64px; height: 64px; border-radius: 50%; background: var(--oro); top: 16%; left: 5%; animation: flotar 7s ease-in-out infinite; }
-    .forma.flotante-2 { width: 100px; height: 100px; border: 5px solid var(--oro); border-radius: 20px; top: 60%; left: 42%; animation: flotar 9s ease-in-out 1s infinite; }
-    .forma.postit {
-      width: 160px; height: 160px; background: var(--oro); border-radius: 6px;
-      box-shadow: 8px 8px 0 rgba(0, 0, 0, 0.28); top: 6%; right: -16px;
-      display: grid; place-items: center; animation: flotar-postit 8s ease-in-out 0.5s infinite;
-    }
-    .postit-texto {
-      font-family: "Bricolage Grotesque", sans-serif;
-      font-weight: 800; font-size: 1.05rem; color: var(--tinta);
-      text-align: center; line-height: 1.25; transform: rotate(-7deg);
-    }
-    .postit-texto small {
-      display: block; font-family: "IBM Plex Mono", monospace; font-weight: 600;
-      font-size: 0.66rem; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 6px;
-    }
-    @keyframes flotar { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
-    @keyframes flotar-postit { 0%, 100% { transform: rotate(6deg) translateY(0); } 50% { transform: rotate(6deg) translateY(-14px); } }
 
     .entrada { opacity: 0; animation: subir 0.7s cubic-bezier(0.2, 0.7, 0.3, 1) forwards; }
     .entrada-1 { animation-delay: 0.05s; }
@@ -594,16 +581,15 @@
     .barra-progreso { position: fixed; top: 0; left: 0; height: 4px; width: 0; background: linear-gradient(90deg, var(--oro), var(--coral)); z-index: 120; transition: width 0.1s linear; }
 
     @media (max-width: 880px) {
-      .forma.flotante-2 { display: none; }
+      .telefono { margin: 0 auto; }
     }
     @media (max-width: 700px) {
-      .forma.postit, .forma.flotante-2 { display: none; }
-      .forma.flotante-1 { top: auto; bottom: 6%; left: 4%; width: 42px; height: 42px; }
+      .mancha-2 { display: none; }
+      .mancha-1 { top: -120px; right: -100px; width: 380px; height: 380px; }
     }
     @media (prefers-reduced-motion: reduce) {
       .entrada, .burbuja, .escribiendo { opacity: 1; animation: none; transform: none; }
-      .marquee-track, .chat, .hero .faro, .hero .forma { animation: none; }
-      .hero .faro { opacity: 0; }
+      .marquee-track, .telefono, .hero .mancha { animation: none; }
     }
   </style>
 </head>
@@ -626,11 +612,9 @@
 
   <main>
     <section id="inicio" class="hero">
-      <div class="faro" aria-hidden="true"></div>
-      <div class="forma flotante-1" aria-hidden="true"></div>
-      <div class="forma flotante-2" aria-hidden="true"></div>
-      <div class="forma postit" aria-hidden="true">
-        <p class="postit-texto">SU WEB AQUÍ<small>lista en 7 días</small></p>
+      <div class="fondo-hero" aria-hidden="true">
+        <span class="mancha mancha-1"></span>
+        <span class="mancha mancha-2"></span>
       </div>
       <div class="contenedor hero-grid">
         <div>
@@ -648,7 +632,8 @@
           </div>
         </div>
 
-        <div class="chat" aria-hidden="true">
+        <div class="telefono" aria-hidden="true">
+          <div class="chat">
           <div class="chat-head">
             <span class="chat-avatar">VN</span>
             <div>
@@ -668,6 +653,7 @@
             <div class="escribiendo"><i></i><i></i><i></i></div>
           </div>
           <div class="chat-pie">Así es un mensaje de tu web con bot de WhatsApp.</div>
+          </div>
         </div>
       </div>
     </section>
